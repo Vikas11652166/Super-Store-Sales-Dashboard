@@ -1,0 +1,22 @@
+# Power BI temporary & lock files
+*.tmp
+*.lock
+~*
+*.pbip.user
+*.pbix.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Python / IDE cache
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+
+# Temp scripts & logs
+scratch/
+*.log
