@@ -102,12 +102,8 @@ Avg Delivery Days = AVERAGE('SuperStore_Sales_Dataset'[AvgDelivery])
 3. **Interactivity**:
    - Use the **Region Slicer** to filter all visual containers by region.
    - Click on any bar or pie slice to cross-highlight connected trends across sales, profit, and state maps.
-
----
-
 ## Project Structure
-
-`	ext
+```
 Super-Store-Sales-Dashboard/
 ├── README.md                        # Master project documentation
 ├── Super store sales dashboard.pbix # Interactive Power BI Dashboard file
@@ -116,10 +112,7 @@ Super-Store-Sales-Dashboard/
 ├── DATASET_DICTIONARY.md            # Dataset field specifications and data types
 ├── SuperStore_Sales_Dataset.csv     # Sample transactional CSV dataset
 └── .gitignore                       # Git exclusion rules for Power BI workspace
-`
-
----
-
+```
 ## Author
 
 **Vikas Adhikari**  
