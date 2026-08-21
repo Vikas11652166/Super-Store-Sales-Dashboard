@@ -107,15 +107,14 @@ Avg Delivery Days = AVERAGE('SuperStore_Sales_Dataset'[AvgDelivery])
 
 ## Project Structure
 
-`
-Power-BI-Super-store-sales-dashboard/
+`	ext
+Super-Store-Sales-Dashboard/
 ├── README.md                        # Master project documentation
 ├── Super store sales dashboard.pbix # Interactive Power BI Dashboard file
 ├── dashboard_preview.png            # High-resolution dashboard screenshot
 ├── DAX_MEASURES.md                  # Comprehensive DAX calculation catalog
 ├── DATASET_DICTIONARY.md            # Dataset field specifications and data types
-├── sample_data/
-│   └── SuperStore_Sales_Dataset.csv  # Sample transactional CSV dataset
+├── SuperStore_Sales_Dataset.csv     # Sample transactional CSV dataset
 └── .gitignore                       # Git exclusion rules for Power BI workspace
 `
 
